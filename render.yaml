@@ -1,0 +1,11 @@
+services:
+  - type: static
+    name: metiri-website-agent-demo
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /index
+        destination: /
+
